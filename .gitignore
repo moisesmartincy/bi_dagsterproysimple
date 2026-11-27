@@ -1,0 +1,25 @@
+.venv/
+.dagster_home/
+.tmp_dagster_home_*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+analytics/duckdb/*.duckdb
+analytics/duckdb/*.wal
+analytics/duckdb/*.tmp
+minio/data/*
+!minio/data/.gitkeep
+superset/home/*
+!superset/home/.gitkeep
+
+# Entornos virtuales y configuración privada local
+venv/
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
